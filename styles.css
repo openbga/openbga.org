@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light;
+  --ink: #14232b;
+  --muted: #4d5c66;
+  --accent: #0a6f7a;
+  --accent-dark: #07525a;
+  --pale: #e3f1f3;
+  --wash: #f4f7f8;
+  --line: #d5dde1;
+  --paper: #ffffff;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-size: 17px; line-height: 1.6; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:hover { color: var(--accent-dark); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+.wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.skip-link { position: absolute; top: -100px; left: 20px; z-index: 2; padding: 12px 20px; background: var(--paper); }
+.skip-link:focus { top: 12px; }
+
+.site-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; padding-block: 22px; }
+.wordmark { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
+.wordmark span span { color: var(--accent); }
+.wordmark img { width: 34px; height: 34px; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 4px 26px; font-size: 15px; font-weight: 600; }
+.site-header nav a { color: var(--ink); text-decoration: none; padding-block: 8px; }
+.site-header nav a:hover, .site-header nav a[aria-current] { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; }
+
+h1, h2 { text-wrap: balance; font-weight: 680; letter-spacing: -0.03em; }
+h1 { font-size: clamp(38px, 5.2vw, 60px); line-height: 1.07; }
+h2 { font-size: clamp(27px, 3vw, 36px); line-height: 1.17; }
+h3 { font-size: 19px; line-height: 1.3; letter-spacing: -0.01em; }
+.lead { margin-top: 24px; max-width: 54ch; font-size: 19px; color: var(--muted); }
+.copy { margin-top: 16px; max-width: 66ch; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.button { min-height: 48px; display: inline-flex; align-items: center; padding: 11px 20px; border: 1px solid var(--accent); border-radius: 6px; font-size: 16px; font-weight: 650; text-decoration: none; }
+.button.primary { background: var(--accent); color: var(--paper); }
+.button.primary:hover { background: var(--accent-dark); color: var(--paper); }
+.button:not(.primary):hover { background: var(--pale); }
+
+.hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; gap: 64px; padding-block: 56px 80px; }
+.page-head { padding-block: 56px 48px; }
+.page-head h1 { max-width: 20ch; }
+
+/* The mark is a well plate. Here each well is one project. */
+.plate { padding: 14px 26px 24px 12px; background: var(--wash); border: 1px solid var(--line); border-radius: 14px 14px 14px 44px; }
+.plate-grid { display: grid; grid-template-columns: 24px repeat(3, minmax(0, 1fr)); gap: 12px; align-items: center; }
+.plate-grid span { text-align: center; font-size: 13px; font-weight: 650; color: var(--muted); }
+.well { display: grid; place-items: center; aspect-ratio: 1; padding: 8px; border: 2px solid var(--accent); border-radius: 50%; background: var(--accent); color: var(--paper); font-size: 14px; font-weight: 650; line-height: 1.2; text-align: center; text-decoration: none; }
+.well:hover { background: var(--accent-dark); color: var(--paper); }
+.well.tool { background: var(--paper); color: var(--accent-dark); }
+.well.tool:hover { background: var(--pale); color: var(--accent-dark); }
+.well:focus-visible { border-radius: 50%; }
+.plate-key { margin: 16px 0 0 36px; font-size: 14px; color: var(--muted); }
+
+.section { padding-block: 72px; }
+.section.tint { background: var(--wash); border-block: 1px solid var(--line); }
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; margin-top: 20px; }
+.projects li { padding-block: 18px; border-top: 1px solid var(--line); }
+.projects p { margin-top: 4px; font-size: 16px; color: var(--muted); }
+.group-title { margin-top: 36px; }
+
+.status { margin-top: 32px; border-bottom: 1px solid var(--line); }
+.status div { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 8px 32px; padding-block: 20px; border-top: 1px solid var(--line); }
+.status dt { font-weight: 650; }
+.status dd { max-width: 66ch; color: var(--muted); }
+
+.table-wrap { margin-top: 32px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 18px 20px 18px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { padding-block: 10px; border-top: 0; font-size: 14px; color: var(--muted); }
+tbody th { font-size: 19px; white-space: nowrap; }
+.amount { font-weight: 650; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.two-up { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
+.bullets { margin-top: 16px; padding-left: 20px; list-style: disc; }
+.bullets li + li { margin-top: 8px; }
+.notice { padding: 20px 24px; background: var(--pale); border-radius: 8px; }
+.notice p { max-width: 78ch; }
+
+footer { padding-block: 36px 48px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+footer ul { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+footer p { margin-top: 14px; max-width: 80ch; }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; gap: 44px; padding-block: 36px 64px; }
+  .plate { max-width: 520px; }
+}
+@media (max-width: 700px) {
+  .projects, .two-up { grid-template-columns: 1fr; }
+  .status div { grid-template-columns: 1fr; }
+  .section { padding-block: 56px; }
+  .page-head { padding-block: 32px 36px; }
+  table, tbody, tr, th, td { display: block; }
+  thead { display: none; }
+  tbody tr { padding-block: 18px; border-top: 1px solid var(--line); }
+  tbody th, td { padding: 2px 0; border: 0; }
+}
+@media (max-width: 420px) {
+  .wrap { width: calc(100% - 32px); }
+  .site-header nav { gap: 4px 16px; font-size: 14px; }
+  .plate { padding: 10px 14px 18px 6px; }
+  .plate-grid { grid-template-columns: 18px repeat(3, minmax(0, 1fr)); gap: 7px; }
+  .well { font-size: 12px; padding: 4px; }
+}
