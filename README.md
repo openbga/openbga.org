@@ -2,7 +2,9 @@
 
 The website of the [OpenBGA](https://github.com/openbga) organization, for <https://openbga.org/>.
 
-It is plain HTML and CSS with no build step. To preview it locally:
+It is plain HTML and CSS with no build step. The sponsor page shows a different project screen on
+each visit; the list is in `sponsor/shots.js` and the images (1060x800, demo data only) are in
+`img/projects/`. To preview the site locally:
 
 ```sh
 python3 -m http.server 8000
