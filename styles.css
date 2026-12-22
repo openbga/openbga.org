@@ -67,6 +67,8 @@ h3 { font-size: 19px; line-height: 1.3; letter-spacing: -0.01em; }
 .status dt { font-weight: 600; }
 .status dd { max-width: 66ch; color: var(--muted); }
 
+.founding { margin-top: 32px; padding: 22px 26px 24px; background: var(--wash); border: 1px solid var(--line); border-left: 8px solid var(--blue); border-radius: 12px; scroll-margin-top: 24px; }
+.founding p { margin-top: 10px; max-width: 78ch; }
 .table-wrap { margin-top: 32px; overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: 18px 20px 18px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
